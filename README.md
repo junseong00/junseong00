@@ -48,10 +48,11 @@
 
 | 기간       | 활동       | 내용                                  |
 |------------|------------|----------------------------------------|
-| 26.11.24 ~ 11.25 | 2026 산학협력 Fair PBL 캡스톤디자인 경진대회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 (최우수상) |
-| 26.11.19 ~ 11.20 | 한국통신학회 추계종합학술발표회(2026) | 표면부호 양자 오류 정정용 합성곱 신경망 복호기의 정확도 향상과 처리 비용: 상용 NPU, GPU, CPU 실측 (우수상) |
-| 26.11.17 | 빅데이터 경진대회 | 화재 예방을 위한 주거 건물 유형 점수표와 유성구 선도 예방점검 지원 정책 제안 (장려상) |
-| 26.10.15 | 창의적 종합설계 경진대회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 (장려상) |
+| 26.12.03 ~ 12.04 | 2026 AI+X 캡스톤디자인 캡스톤디자인 작품전시회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 **(금상)** |
+| 26.11.24 ~ 11.25 | 2026 산학협력 Fair PBL 캡스톤디자인 경진대회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 **(최우수상)** |
+| 26.11.19 ~ 11.20 | 한국통신학회 추계종합학술발표회(2026) | 표면부호 양자 오류 정정용 합성곱 신경망 복호기의 정확도 향상과 처리 비용: 상용 NPU, GPU, CPU 실측 **(우수상)** |
+| 26.11.17 | 빅데이터 경진대회 | 화재 예방을 위한 주거 건물 유형 점수표와 유성구 선도 예방점검 지원 정책 제안 **(장려상)** |
+| 26.10.15 | 창의적 종합설계 경진대회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 **(장려상)** |
 | 26.09.14 | Physics-Derived Curricula for Dissipative Tavis-Cummings Quantum Battery Control (1저자, SCIE) | Physica Scripta |
 | 26.09.04 ~ 09.06 | 제28회 국제로봇올림피아드(IRO) 진행요원 | 국제 로봇대회 현장 운영 및 경기 진행 지원 |
 | 26.08.26 ~ 08.27 | AX 인재 온보딩 교육  | 클로드 AI 활용 자료수집, 분석, 시각화, 보고서 작성 등 직무 실습 |
@@ -117,7 +118,7 @@
 | 8 | Structured EXPLAIN Feedback Improves SQL Generation with a 4B SLM on Industrial Time-Series Data | Byounghoon Son, Minsung Jung, Hyeonseok Jang, Beomdo Park, Gihun Gil, **Junseong Park**, Minu Baek, Yeojin Jang and Sangkeum Lee | AIDataSci @ KDD 2026 | 2026 | International Workshop |
 | 8 | LLM Priors for Sample-Efficient Industrial Control in Digital-Twin Simulation | Gihun Gil, Minu Baek, Yeojin Jang, Byounghoon Son, **Junseong Park**, Beomdo Park, Hyeonseok Jang, Minsung Jung and Sangkeum Lee | AIDataSci @ KDD 2026 | 2026 | International Workshop |
 | 10 | Multi-Stage Reinforcement Learning for Robust Charging of Quantum Batteries (Student Abstract) | Beomdo Park, Hyeonseok Jang, **Junseong Park**, Minu Baek, Gihun Gil, Minsung Jung, Woohyeon Kwon, Harin Jang, Yeojin Jang, Hoon Jeong, Taewook Heo, Sangkeum Lee | AAAI Conference on Artificial Intelligence | 2026 | International Conference (Poster) |
-| 11 | 표면부호 양자 오류 정정용 합성곱 신경망 복호기의 정확도 향상과 처리 비용: 상용 NPU, GPU, CPU 실측 | **박준성**, 길기훈, 김태훈, 이상금 | 한국통신학회 추계종합학술발표 | 2026 | - |
+| 11 | 표면부호 양자 오류 정정용 합성곱 신경망 복호기의 정확도 향상과 처리 비용: 상용 NPU, GPU, CPU 실측 | **박준성**, 길기훈, 김태훈, 이상금 | 한국통신학회 추계종합학술발표 | 2026 | **우수상 수상** |
 | 12 | 회전 표면 부호 기반 양자 오류 정정을 위한 경량 MLP 디코더의 양자화 및 FPGA 매핑 적합성 분석 | **박준성**, 박범도, 장현석, 이상금 | 대한전자공학회 하계종합학술대회 | 2026 | - |
 | 13 | 엣지 환경에서의 QEC를 위한 Hybrid 지식 증류 기반의 PTQ 경량화 파이프라인 설계 | 장현석, **박준성**, 박범도, 이상금 | 대한전자공학회 하계종합학술대회 | 2026 | - |
 | 14 | 긍정, 부정 기여 분석과 선택적 호출 게이트 기반 표면 부호 AI 사전 디코더의 호출 보정 | 박범도, 장현석, **박준성**, 이상금 | 대한전자공학회 하계종합학술대회 | 2026 | - |
