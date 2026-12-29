@@ -4,12 +4,12 @@
 
 ### 🏫 About Me
 - 국립한밭대학교 컴퓨터공학과 4학년 재학
-- [Eco AI LAB](https://sites.google.com/view/ecoai) 활동
+- [Eco AI LAB](https://sites.google.com/view/ecoai)
 
 ### 💡 Interests
 - 머신러닝 & 딥러닝  
 - 강화학습
-- 데이터 분석  
+- 양자컴퓨팅
 
 ### 🚀 Projects
 - 산업 전력 데이터 분석을 통한 최적화 모델 개발
@@ -48,6 +48,7 @@
 
 | 기간       | 활동       | 내용                                  |
 |------------|------------|----------------------------------------|
+| 27.02.16 ~ -02.23 | Confidence Quality, Not Standalone Accuracy, Ranks Deferral Budgets in Neural Quantum Decoding (Student Abstract) (Poster) | AAAI 2027, Montréal, Canada |
 | 26.12.03 ~ 12.04 | 2026 AI+X 캡스톤디자인 캡스톤디자인 작품전시회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 **(금상)** |
 | 26.11.24 ~ 11.25 | 2026 산학협력 Fair PBL 캡스톤디자인 경진대회 | 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 **(최우수상)** |
 | 26.11.19 ~ 11.20 | 한국통신학회 추계종합학술발표회(2026) | 표면부호 양자 오류 정정용 합성곱 신경망 복호기의 정확도 향상과 처리 비용: 상용 NPU, GPU, CPU 실측 **(우수상)** |
