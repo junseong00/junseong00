@@ -13,7 +13,7 @@
 
 ### 🚀 Projects
 - Development of Optimization Models through Industrial Power Data Analysis
-- 양자 배터리 충전 최적화
+- Quantum Battery Charging Optimization
 - 양자 오류 정정
 
 ### 🧩 Issue
