@@ -8,8 +8,8 @@
 
 ### 💡 Interests
 - Machine Learning & Deep Learning
-- 강화학습
-- 양자컴퓨팅
+- Reinforcement Learning
+- Quantum Computing
 
 ### 🚀 Projects
 - 산업 전력 데이터 분석을 통한 최적화 모델 개발
