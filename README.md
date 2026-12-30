@@ -3,7 +3,7 @@
 
 
 ### 🏫 About Me
-- 국립한밭대학교 컴퓨터공학과 4학년 재학
+- M.S. Student in Computer Engineering, Hanbat National University
 - [Eco AI LAB](https://sites.google.com/view/ecoai)
 
 ### 💡 Interests
