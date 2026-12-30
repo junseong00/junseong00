@@ -14,7 +14,7 @@
 ### 🚀 Projects
 - Development of Optimization Models through Industrial Power Data Analysis
 - Quantum Battery Charging Optimization
-- 양자 오류 정정
+- Quantum Error Correction
 
 ### 🧩 Issue
 ### 🧩 Issue
