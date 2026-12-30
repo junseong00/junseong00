@@ -7,7 +7,7 @@
 - [Eco AI LAB](https://sites.google.com/view/ecoai)
 
 ### 💡 Interests
-- 머신러닝 & 딥러닝  
+- Machine Learning & Deep Learning
 - 강화학습
 - 양자컴퓨팅
 
