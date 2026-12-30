@@ -12,7 +12,7 @@
 - Quantum Computing
 
 ### 🚀 Projects
-- 산업 전력 데이터 분석을 통한 최적화 모델 개발
+- Development of Optimization Models through Industrial Power Data Analysis
 - 양자 배터리 충전 최적화
 - 양자 오류 정정
 
